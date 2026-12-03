@@ -1,1 +1,2 @@
 flask
+pymodbus>=3.16
