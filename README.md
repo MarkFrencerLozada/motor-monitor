@@ -1,3 +1,7 @@
+![Desktop view](screenshot-desktop.png)
+
+<img src="screenshot-phone.png" width="300" alt="Phone view">
+
 # Motor Monitor Dashboard
 
 A lightweight Flask web dashboard for industrial motor condition monitoring. It tracks current, winding temperature, and vibration, flags OK / WARN / ALARM status, and estimates minutes to a temperature alarm from the recent trend.
@@ -48,3 +52,5 @@ Alarm thresholds are currently placeholders (20 A FLA, 110/130 C, 4.5/7.1 mm/s) 
 ## Author
 
 Mark Frencer Lozada, REE | github.com/MarkFrencerLozada
+
+
