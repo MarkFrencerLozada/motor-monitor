@@ -39,13 +39,21 @@ Example:
 
     curl -X POST localhost:5070/api/reading -H "Content-Type: application/json" -d '{"current":18.5,"temp":85,"vib":2.1}'
 
-## Status
+## Alarm limits
 
-Alarm thresholds are currently placeholders (20 A FLA, 110/130 C, 4.5/7.1 mm/s) and must be set from the motor nameplate and applicable standards before real use.
+Limits are computed from the motor nameplate (editable in the UI):
+
+| Signal | Warn | Alarm | Basis |
+|---|---|---|---|
+| Winding temperature | 40 C + rated rise (B 120, F 145, H 165 C) | Thermal class limit (B 130, F 155, H 180 C) | IEC 60034-1 / IEC 60085 |
+| Vibration (RMS velocity) | Zone B/C boundary | Zone C/D boundary | ISO 20816-3, by machine group and foundation |
+| Current | FLA x service factor | +10% | Engineering choice, not from a standard |
+
+Assumes a winding temperature sensor. Motors under 15 kW are outside the scope of ISO 20816-3.
 
 ## Roadmap
 
-- [ ] Nameplate-based thresholds with cited standards
+- [x] Nameplate-based thresholds with cited standards
 - [ ] CSV import / export
 - [ ] Modbus input (pymodbus)
 
