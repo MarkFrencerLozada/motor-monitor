@@ -1,5 +1,7 @@
 ![Desktop view](screenshot-desktop.png)
 
+![Nameplate panel](screenshot-nameplate.png)
+
 <img src="screenshot-phone.png" width="300" alt="Phone view">
 
 # Motor Monitor Dashboard
@@ -60,5 +62,6 @@ Assumes a winding temperature sensor. Motors under 15 kW are outside the scope o
 ## Author
 
 Mark Frencer Lozada, REE | github.com/MarkFrencerLozada
+
 
 
