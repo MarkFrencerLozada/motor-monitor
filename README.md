@@ -53,11 +53,15 @@ Limits are computed from the motor nameplate (editable in the UI):
 
 Assumes a winding temperature sensor. Motors under 15 kW are outside the scope of ISO 20816-3.
 
+## Modbus TCP input
+
+Reads current, winding temperature and vibration from holding registers (function 03, unsigned 16-bit, value = register x scale). Host, port, unit ID, register addresses and scales are set in the UI. If the connection is lost, the built-in simulator takes over until it returns. `sim_plc.py` is a fake PLC for testing without hardware.
+
 ## Roadmap
 
 - [x] Nameplate-based thresholds with cited standards
 - [ ] CSV import / export
-- [ ] Modbus input (pymodbus)
+- [x] Modbus input (pymodbus)
 
 ## Author
 
