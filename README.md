@@ -2,6 +2,8 @@
 
 ![Nameplate panel](screenshot-nameplate.png)
 
+![Modbus input](screenshot-modbus.png)
+
 <img src="screenshot-phone.png" width="300" alt="Phone view">
 
 # Motor Monitor Dashboard
@@ -66,6 +68,7 @@ Reads current, winding temperature and vibration from holding registers (functio
 ## Author
 
 Mark Frencer Lozada, REE | github.com/MarkFrencerLozada
+
 
 
 
